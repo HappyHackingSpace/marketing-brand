@@ -1,5 +1,7 @@
 # Marketing Brand
 
+English · [Kurmancî](README.kmr.md)
+
 ## Table of Contents
 
 - [Links](#links)
