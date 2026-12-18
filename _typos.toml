@@ -1,0 +1,6 @@
+[files]
+extend-exclude = ["README.kmr.md"]
+
+[default.extend-words]
+# Canva is a product name.
+canva = "canva"
